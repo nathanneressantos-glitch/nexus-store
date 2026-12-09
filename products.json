@@ -1,0 +1,26 @@
+{
+  "products": {
+    "proxy-android": {
+      "name": "Proxy Android",
+      "value": 5.0,
+      "description": "Proxy android para free fire",
+      "video_id": "android"
+    },
+    "proxy-ios": {
+      "name": "Proxy iOS",
+      "value": 5.0,
+      "description": "Proxy iOS para free fire",
+      "video_id": "ios"
+    },
+    "contas-free-fire": {
+      "name": "Contas Free Fire",
+      "value": 10.0,
+      "description": "Contas free fire",
+      "video_id": ""
+    }
+  },
+  "videos": {
+    "android": "",
+    "ios": ""
+  }
+}
